@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 208">
+<defs>
+ <linearGradient id="y" x2=".95" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b9e8ef"/><stop offset=".44" stop-color="#63afca"/><stop offset=".9" stop-color="#397a9e"/></linearGradient>
+ <linearGradient id="c" x2="1" y2=".2"><stop stop-color="#91c5d6"/><stop offset=".6" stop-color="#427d9d"/><stop offset="1" stop-color="#2e6686"/></linearGradient>
+ <pattern id="knit" width="7.5" height="9.5" patternUnits="userSpaceOnUse"><path d="M.6 1.8 Q2.2 6 3.9 6.8 Q5.4 4.7 6.8 1.4" fill="none" stroke="#e1f4ef" stroke-opacity=".42" stroke-width="1.25"/></pattern>
+ <pattern id="rib" width="8" height="12" patternUnits="userSpaceOnUse"><path d="M2 0v12 M5 0v12" fill="none" stroke="#e4f6ed" stroke-opacity=".65" stroke-width="1.2"/></pattern>
+ <path id="hand" d="M46 156C32 143 21 128 15 105C11 91 14 82 22 78C33 73 42 82 49 93L52 98L52 55C52 29 66 13 83 11C109 7 125 23 130 44C135 67 135 99 129 125L122 153Q89 166 46 156Z"/>
+ <path id="cuff" d="M43 149Q84 157 125 146L128 176Q98 189 48 183Z"/>
+ <g id="arm" fill="none" stroke="#f7fcf0" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -4V-29M-6 -23L0 -17L6 -23M-8 -15L0 -8L8 -15" stroke-width="2.6"/></g>
+</defs>
+<g transform="rotate(15 85 105)">
+ <use href="#hand" fill="url(#y)" stroke="#598ea6" stroke-width="2"/><use href="#hand" fill="url(#knit)"/>
+ <path d="M54 91Q49 57 59 34Q69 13 84 14" stroke="#e6f4f4" opacity=".65" stroke-width="3" stroke-linecap="round" fill="none"/>
+ <g transform="translate(90 82)"><use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/><circle r="4" fill="#eaf7ed"/></g>
+ <path d="M48 132Q83 143 128 130M46 138Q84 150 126 136" fill="none" stroke="#eef8ee" stroke-width="2.8" stroke-dasharray="3 2"/>
+ <use href="#cuff" fill="url(#c)" stroke="#5289a3" stroke-width="2"/><use href="#cuff" fill="url(#rib)"/><path d="M47 151Q85 162 122 149M50 180Q90 186 125 175" fill="none" stroke="#d4e9e9" stroke-width="2"/>
+</g></svg>

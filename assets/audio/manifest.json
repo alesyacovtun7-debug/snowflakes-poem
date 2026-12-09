@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "speech": {
+    "line-1": {
+      "src": "line-1-3923e58d4611b7b0.wav",
+      "sha256": "3923e58d4611b7b024ec573eaf00a56b1d62c93ed5f93c93a9d3bcfb9e4619e0",
+      "duration": 1.621,
+      "peak_dbfs": -8.07,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-2": {
+      "src": "line-2-471ff1e252d66c09.wav",
+      "sha256": "471ff1e252d66c091ab9d72ed92770de23cccfe2f70c3bfb2c42273866d79632",
+      "duration": 1.414,
+      "peak_dbfs": -6.48,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-3": {
+      "src": "line-3-3923e58d4611b7b0.wav",
+      "sha256": "3923e58d4611b7b024ec573eaf00a56b1d62c93ed5f93c93a9d3bcfb9e4619e0",
+      "duration": 1.621,
+      "peak_dbfs": -8.07,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-4": {
+      "src": "line-4-8230f325dd02b796.wav",
+      "sha256": "8230f325dd02b79667de5718c8bb578d0828ce20508b45486e01d3d90c2fccdd",
+      "duration": 1.3,
+      "peak_dbfs": -5.56,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-5": {
+      "src": "line-5-3923e58d4611b7b0.wav",
+      "sha256": "3923e58d4611b7b024ec573eaf00a56b1d62c93ed5f93c93a9d3bcfb9e4619e0",
+      "duration": 1.621,
+      "peak_dbfs": -8.07,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-6": {
+      "src": "line-6-fe9e438f91e37a93.wav",
+      "sha256": "fe9e438f91e37a93a0d887cf1215467de7f52d37dc43492b09c784ccd6885eb3",
+      "duration": 1.003,
+      "peak_dbfs": -8.39,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-7": {
+      "src": "line-7-3923e58d4611b7b0.wav",
+      "sha256": "3923e58d4611b7b024ec573eaf00a56b1d62c93ed5f93c93a9d3bcfb9e4619e0",
+      "duration": 1.621,
+      "peak_dbfs": -8.07,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "line-8": {
+      "src": "line-8-11b26601c2146325.wav",
+      "sha256": "11b26601c214632564bcb06e69111896200b5a9511fcdb7c8b555206609ed60e",
+      "duration": 1.067,
+      "peak_dbfs": -6.16,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-snowflakes": {
+      "src": "word-snowflakes-f2454ea7d87e369b.wav",
+      "sha256": "f2454ea7d87e369b948d344a48a943aeb7ca1cb3499d34d52e522fe8b55a5781",
+      "duration": 1.237,
+      "peak_dbfs": -7.85,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-dance": {
+      "src": "word-dance-1360b2d20a369500.wav",
+      "sha256": "1360b2d20a3695001214ad3c65a33fdd89f954fc477c7ea769479eea71d3001b",
+      "duration": 0.853,
+      "peak_dbfs": -6.52,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-all": {
+      "src": "word-all-dc432b1fa8c73210.wav",
+      "sha256": "dc432b1fa8c732109b07c1dea2aa3b84a8affe904a68a1f303e93e22f5aba223",
+      "duration": 0.661,
+      "peak_dbfs": -8.67,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-around": {
+      "src": "word-around-d8ed41c6f6b8de1b.wav",
+      "sha256": "d8ed41c6f6b8de1b819f11ce82a3758cb8d71d33edf2432bace9be25c3559365",
+      "duration": 1.067,
+      "peak_dbfs": -5.49,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-touch": {
+      "src": "word-touch-2e3f0b2e5ba94f2f.wav",
+      "sha256": "2e3f0b2e5ba94f2fb368ead99e5bc472b6108aef31d90acbcadbe32e77c1d246",
+      "duration": 0.747,
+      "peak_dbfs": -6.87,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-the": {
+      "src": "word-the-bbc0ce7856aac1c4.wav",
+      "sha256": "bbc0ce7856aac1c48cc42be94b0b2084481ce5e7143112ee697a90e1251d5b8d",
+      "duration": 0.533,
+      "peak_dbfs": -9.47,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-ground": {
+      "src": "word-ground-6138aa6e3cc48cf6.wav",
+      "sha256": "6138aa6e3cc48cf6bc52f7ec54d1a935be069b2f0d797db0244455f195c55178",
+      "duration": 1.003,
+      "peak_dbfs": -7.28,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-in": {
+      "src": "word-in-b4d5e7d97466b0b5.wav",
+      "sha256": "b4d5e7d97466b0b5ec384f655bc3fbaba1e14d885431c7fd81df7f945cc57c5d",
+      "duration": 0.768,
+      "peak_dbfs": -7.13,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-air": {
+      "src": "word-air-e056ad353d3e018d.wav",
+      "sha256": "e056ad353d3e018d7c04bb0d23cbb4e5d4b68101ca8ef021e6a9aeef33a191d6",
+      "duration": 0.747,
+      "peak_dbfs": -8.13,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-everywhere": {
+      "src": "word-everywhere-67c45387b98356fb.wav",
+      "sha256": "67c45387b98356fb0a1742521e147275fd7b30bb2a0c1e7db020b8642d228095",
+      "duration": 1.045,
+      "peak_dbfs": -4.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "part-1": {
+      "src": "part-1-7c83a546fe22d847.wav",
+      "sha256": "7c83a546fe22d8475ae968b1ff56e49aea96e97febbaab633156e7acdb1e023e",
+      "duration": 6.797,
+      "peak_dbfs": -5.56,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "part-2": {
+      "src": "part-2-73cc213efb7dc836.wav",
+      "sha256": "73cc213efb7dc836714082fe0392df932bea754892b52415f6077811a2c120bf",
+      "duration": 6.152,
+      "peak_dbfs": -6.16,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "poem": {
+      "src": "poem-2ba9ee829757827b.wav",
+      "sha256": "2ba9ee829757827bf21842c0d7b3e66a242c7a778d48a5d3c48f64166e48eefc",
+      "duration": 13.569,
+      "peak_dbfs": -5.56,
+      "lang": "en-us",
+      "reviewed": false
+    }
+  },
+  "tracks": {},
+  "sfx": [
+    "click",
+    "correct",
+    "win"
+  ]
+}
